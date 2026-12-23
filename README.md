@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Sage Data & Analytics](https://sage.com)**  
-
-  Cloud data management and financial intelligence suite built for Sage ERPs automating multi-entity consolidation, pre-built P&L/balance sheet data models, and executive KPI reporting.
-
-
-
-- **[Microsoft Power BI (Microsoft Fabric)](https://microsoft.com)**  
-
-  Ubiquitous enterprise BI and financial reporting platform featuring Power Query ETL, DAX financial time-intelligence formulas, paginated statements, and Excel live-connect integration.
-
-
-
-- **[Tableau (Salesforce)](https://tableau.com)**  
-
-  Industry-leading visual analytics platform widely used by finance and executive teams for interactive revenue cohorts, margin waterfalls, and governed self-service exploration.
-
-
-
-- **[Google Looker & Looker Studio](https://google.com)**  
-
-  Enterprise BI and embedded analytics platform powered by LookML—ensuring standardized GAAP/SaaS revenue, ARR, and gross-margin definitions across every department.
-
-
-
-- **[Domo](https://domo.com)**  
-
-  Cloud-native Business Intelligence and data experience platform uniting 1,000+ ERP/CRM connectors, Magic ETL pipelines, real-time executive cards, and mobile alerts.
-
-
-
-- **[Sigma Computing](https://sigmacomputing.com)**  
-
-  Cloud-native analytics platform offering a familiar spreadsheet UI that compiles financial formulas directly into live SQL queries against billions of warehouse rows in Snowflake, Databricks, and BigQuery.
-
-
-
-- **[Fathom](https://fathomhq.com)**  
-
-  Financial analysis, management reporting, and three-way cash-flow forecasting SaaS integrating directly with Xero, QuickBooks, and Sage for multi-entity consolidations and KPI tracking.
-
-
-
-- **[Datarails](https://datarails.com)**  
-
-  Excel-native FP&A platform automating financial consolidation, budget-vs-actual variance analysis, month-end reporting packs, and scenario modeling without forcing finance teams out of spreadsheets.
-
-
-
-- **[Phocas](https://phocassoftware.com)**  
-
-  Cloud BI and FP&A analytics software purpose-built for wholesale, manufacturing, and retail enterprises to analyze P&L statements, rebates, inventory margins, and sales budgets.
-
-
-
-- **[Zoho Analytics](https://zoho.com)**  
-
-  Self-service BI and financial data analytics platform featuring Zia AI insights, 500+ ERP/accounting connectors, automated financial ratios, and white-label embedded dashboards.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Power BI (Microsoft Fabric)](https://microsoft.com)** | Ubiquitous enterprise BI and financial reporting platform featuring Power Query ETL, DAX financial time-intelligence formulas, paginated statements, and Excel live-connect integration. | **$14/user/month** (Power BI Pro, billed annually) | **Free forever (Power BI Desktop / Fabric Free):** 1 GB model size limit, max 8 scheduled refreshes/day, personal "My Workspace" only (no cloud sharing/collaboration). | **~$3.0T–$3.5T+ market cap** (Microsoft) |
+| **[Google Looker & Looker Studio](https://google.com)** | Enterprise BI and embedded analytics platform powered by LookML—ensuring standardized GAAP/SaaS revenue, ARR, and gross-margin definitions across every department. | **$9/user/project/month** (Looker Studio Pro); **$5,000/month** (Looker Standard, ~10 Standard + 2 Dev users) | **Free forever (Looker Studio):** Unlimited reports, up to 5 blended data sources, native Google connectors only, 12-hour refresh on some sources, single-user ownership. **Looker:** **90-day free trial** instance. | **Multi-trillion ($2.0T+) market cap** (Alphabet / Google) |
+| **[Tableau (Salesforce)](https://tableau.com)** | Industry-leading visual analytics platform widely used by finance and executive teams for interactive revenue cohorts, margin waterfalls, and governed self-service exploration. | **$15/user/month** (Viewer), **$42/user/month** (Explorer), **$75/user/month** (Creator, billed annually) | **14-day free trial** for Tableau Desktop / Cloud. No permanent free tier for teams (Tableau Public is limited to public dashboards and local CSV/Excel files). | **~$250B+ market cap** (Salesforce; acquired Tableau for $15.7B) |
+| **[Sage Data & Analytics](https://sage.com)** | Cloud data management and financial intelligence suite built for Sage ERPs automating multi-entity consolidation, pre-built P&L/balance sheet data models, and executive KPI reporting. | **~$1,000+/year** (custom quote based on users, ERP connectors, and cloud/on-prem deployment) | **No self-service free trial or free tier.** Evaluation requires a guided demo or structured proof-of-concept via a certified Sage partner. | **~£12B–£13B (~$15B–$16B) market cap**; **~$3.3B–$3.7B** annual revenue (The Sage Group plc) |
+| **[Zoho Analytics](https://zoho.com)** | Self-service BI and financial data analytics platform featuring Zia AI insights, 500+ ERP/accounting connectors, automated financial ratios, and white-label embedded dashboards. | **$24/month** (Basic, billed annually; $30/month monthly) for 2 users & 500K rows | **Free forever:** 2 users, 10,000 rows, 5 workspaces, unlimited basic reports/dashboards. | **~$12B–$12.5B estimated valuation**; **~$1.4B–$1.5B** annual revenue (Zoho Corp) |
+| **[Sigma Computing](https://sigmacomputing.com)** | Cloud-native analytics platform offering a familiar spreadsheet UI that compiles financial formulas directly into live SQL queries against billions of warehouse rows in Snowflake, Databricks, and BigQuery. | **~$300/month** (~$15,000+/year annual contracts) | **7-day free trial** with sample data or your own cloud data warehouse connection; production deployment requires a paid contract. | **$3B valuation**; **$200M+ ARR** |
+| **[Fathom](https://fathomhq.com)** | Financial analysis, management reporting, and three-way cash-flow forecasting SaaS integrating directly with Xero, QuickBooks, and Sage for multi-entity consolidations and KPI tracking. | **$59/month** (Fathom Pro for 1 company); **$67/month** (Portfolio for up to 100 companies) | **14-day free trial** with full functionality (3-way cash-flow forecasting, consolidations, custom reporting) and unlimited users. | **Part of The Access Group** (multi-billion valuation enterprise software group) |
+| **[Domo](https://domo.com)** | Cloud-native Business Intelligence and data experience platform uniting 1,000+ ERP/CRM connectors, Magic ETL pipelines, real-time executive cards, and mobile alerts. | **~$30,000/year** (entry-level credit-based consumption contracts, unlimited users) | **30-day free trial** with enterprise features, no credit card required, and no hard credit limits during evaluation (legacy freemium tier closed). | **$400M acquisition** (core AI/data platform by Progress Software); **~$317M** annual revenue |
+| **[Datarails](https://datarails.com)** | Excel-native FP&A platform automating financial consolidation, budget-vs-actual variance analysis, month-end reporting packs, and scenario modeling without forcing finance teams out of spreadsheets. | **~$24,000/year** (entry Professional tier: ~2 finance users, 1 integration) | **No free trial or free tier.** Evaluation is conducted via sales demo and scoping. | **Private** (mid-market FP&A SaaS; ~$50M+ VC raised) |
+| **[Phocas](https://phocassoftware.com)** | Cloud BI and FP&A analytics software purpose-built for wholesale, manufacturing, and retail enterprises to analyze P&L statements, rebates, inventory margins, and sales budgets. | **~$1,000/month** (entry-level core BI/FP&A package) | **No free trial or free tier.** Evaluation requires a customized live demo with sales. | **Private** (backed by Accel-KKR; upper-mid-market SaaS) |
 
 
 
