@@ -62,7 +62,7 @@ The sector is **moderately concentrated at the top**—dominated by hyperscaler 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub Stars_Count (descending). Click any Stars_Badge to view the repository's stargazers.*
 
 - **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub Repo stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Ubiquitous open-source visualization and alerting suite supporting PostgreSQL, ClickHouse, and TimescaleDB for real-time payment volume, SaaS MRR, and treasury monitoring dashboards.
@@ -150,4 +150,4 @@ If you found this curated list helpful:
 
 ## ⚠️ Disclaimer
 
-Pricing, free tier limits, valuations, and GitHub star counts are subject to change over time. Always verify current terms directly with the respective vendor or repository.
+Pricing, free tier limits, valuations, and GitHub Stars_Counts are subject to change over time. Always verify current terms directly with the respective vendor or repository.
